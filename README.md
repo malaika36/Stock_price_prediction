@@ -1,0 +1,1 @@
+This project focuses on predicting future stock prices using historical market data and machine learning techniques. The goal is to analyze past stock trends, identify patterns, and build a predictive model that can estimate future closing prices of a stock.
